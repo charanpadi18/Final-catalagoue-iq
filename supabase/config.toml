@@ -1,0 +1,4 @@
+project_id = "catalogueiq"
+
+[functions.ai-suggest]
+verify_jwt = false
